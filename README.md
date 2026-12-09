@@ -7,7 +7,7 @@ This is a Chinese tutorial video series I started in November 2026. The voiceove
 
 If a clip plays without sound, click the speaker icon on the player.
 
-[视频占位：上传用的视频/第1集片段一 一句话背后发了什么 (Ep1 clip 1).mp4]
+https://github.com/user-attachments/assets/85493bc2-f37d-4431-8277-e396ec4ebbe6
 
 A clip from Episode 1 (1 min 19 s) showing what Claude Code actually sends to the model after you type a single sentence. The clip turns on an official Claude Code switch that saves every request as a file, and every log on screen comes from a real run. The sentence typed in is 14 characters including punctuation, while the first request sent to the model is 42,381 characters: two thirds are descriptions of 11 tools, and the sentence itself is 0.03%.
 
@@ -42,7 +42,7 @@ The second stuck point in Episode 1 came from a naming clash: two of the tools t
 
 ## How to answer when a client asks if the AI will make things up
 
-[视频占位：上传用的视频/第1集片段二 它会不会乱说 (Ep1 clip 2).mp4]
+https://github.com/user-attachments/assets/cc02056b-1bb5-4ad3-ab20-6c6cecdaa675
 
 Another clip from Episode 1 (1 min 38 s). Throughout the series, the client is a fictional home appliance company, and the course builds an AI customer support assistant for it. This clip shows how to answer when the client asks whether it will make things up: the answer is yes, so three measures back it up. Every answer cites its source, down to which manual and which item. Phase one is only for support staff, who review each AI draft before sending it to a customer, keeping a human in the loop. Every exchange is logged, the assistant is tested repeatedly on a set of real questions before launch, and spot checks continue regularly after launch. The clip also uses the real 2024 Air Canada chatbot case to explain why keeping a human in the loop needs such care.
 
@@ -75,7 +75,7 @@ The first drafts of 6 episodes cover agent development, starting from how an age
 
 播放时如果没有声音，点一下播放器上的喇叭图标。
 
-[视频占位：上传用的视频/第1集片段一 一句话背后发了什么 (Ep1 clip 1).mp4]
+https://github.com/user-attachments/assets/85493bc2-f37d-4431-8277-e396ec4ebbe6
 
 第 1 集片段（1 分 19 秒），展示在 Claude Code 里输入一句话后，背后到底发给了模型什么。片中打开了 Claude Code 的一个官方开关，把每次发给模型的内容另存成文件，画面上的记录都是真跑出来的。输入的一句话连标点 14 个字符，首次发给模型的有 42,381 个字符，其中三分之二是 11 样工具的说明，输入的那句只占 0.03%。
 
@@ -110,7 +110,7 @@ flowchart TB
 
 ## 客户问「它会不会乱说」怎么答
 
-[视频占位：上传用的视频/第1集片段二 它会不会乱说 (Ep1 clip 2).mp4]
+https://github.com/user-attachments/assets/cc02056b-1bb5-4ad3-ab20-6c6cecdaa675
 
 这段也出自第 1 集（1 分 38 秒）。整套课拿一家虚构的家电公司当客户，从头到尾讲给它做的 AI 客服助手。这一段讲客户问「它会不会乱说」时怎么答：直接答会，再用三件事兜底。第一，每句回答都带出处，标明出自哪份说明书的哪一条。第二，头一期只给客服用，AI 写完由客服看过再发给顾客，中间留人把关（human in the loop）。第三，每次问答都留记录，上线前拿一批真问题反复测试，上线后定期抽查。片中还用 2024 年加拿大航空聊天机器人的真实案例，讲为什么留人把关必须这么小心。
 

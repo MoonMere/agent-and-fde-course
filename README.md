@@ -58,7 +58,7 @@ Another clip from Episode 1 (1 min 38 s). Throughout the series, the client is a
 - **I set the quality bar**: professionals in the field should see these as tutorials they would recommend to the interns and newcomers they mentor.
 - **I decide how the models split the work and who checks whom**: roles are assigned by difficulty. One rule I hold firm on is that a single AI must never write code, run code and also teach, so each AI sticks to its own job.
 - **After watching the first version of Episode 1, I pointed out it lacked interactive exercises**: Episode 1 now ends each section with a short question for viewers to try answering first.
-- **The intro and outro music comes from my other project**: it is classical music played by [AI Pianist](https://github.com/MoonMere/ai-pianist).
+- **The intro and outro music comes from my other project**: the finished intro and outro use classical music played by [AI Pianist](https://github.com/MoonMere/ai-pianist). They will go onto every episode once the whole series is done, and I will pick the pieces one by one then.
 
 ## First drafts of 6 episodes are done, and FDE research is under way
 
@@ -126,7 +126,7 @@ https://github.com/user-attachments/assets/cc02056b-1bb5-4ad3-ab20-6c6cecdaa675
 - **这套视频要达到的水平由我来定**：让专业的人看了也觉得，这是会推荐给他们带的实习生、新生的教学视频。
 - **几个 AI 怎么分工、谁检查谁，由我来定**：分工按难度来。我定的规矩里有一条，绝对不能让一个 AI 既写代码、跑代码又负责教学，必须专事专做。
 - **看完第 1 集第一版，我提出缺少互动练习**：现在的第 1 集每讲完一块，都会出一道小题，让看的人先自己答。
-- **片头片尾的配乐来自我另一个项目**：用的是 [AI 钢琴家](https://github.com/MoonMere/ai-pianist) 弹的古典乐。
+- **片头片尾的配乐来自我另一个项目**：片头片尾已经做好，配的是 [AI 钢琴家](https://github.com/MoonMere/ai-pianist) 弹的古典乐，等整套视频做完再接到每一集上，到时候用哪几首由我一首一首挑。
 
 ## 已完成 6 集 Agent 开发初版，FDE 部分正在调研
 
